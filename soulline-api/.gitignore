@@ -1,0 +1,10 @@
+.secrets/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.venv/
+outputs/
+*.task.json
+*.run.lock
+*.part
