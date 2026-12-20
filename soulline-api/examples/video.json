@@ -1,0 +1,12 @@
+{
+  "modality": "video",
+  "prompt": "A wide cinematic landscape shot, slowly dolly forward toward a snowy mountain observatory at sunrise, stable natural light",
+  "parameters": {
+    "model": "Seedance2.5特价满参",
+    "video_profile": "multi_reference",
+    "duration": 5,
+    "ratio": "16:9",
+    "prompt_language": "en"
+  },
+  "output": "outputs/observatory.mp4"
+}
