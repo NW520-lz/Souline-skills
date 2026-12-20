@@ -1,0 +1,23 @@
+{
+  "modality": "video",
+  "prompt": "Slowly move toward the observatory while the snowfall drifts across the foreground.",
+  "parameters": {
+    "model": "Seedance2.5特价满参",
+    "video_profile": "multi_reference",
+    "duration": 5,
+    "ratio": "16:9",
+    "prompt_language": "en"
+  },
+  "references": ["inputs/observatory.png"],
+  "reference_bindings": [
+    {
+      "path": "inputs/observatory.png",
+      "order": 1,
+      "role": "reference_image",
+      "label": "Observatory reference",
+      "may_control": ["architecture", "landscape composition"],
+      "must_not_control": ["camera motion", "video duration"]
+    }
+  ],
+  "output": "outputs/observatory-reference.mp4"
+}
