@@ -1,0 +1,10 @@
+{
+  "modality": "image",
+  "prompt": "A cinematic photograph of a small observatory on a snowy mountain at sunrise, realistic lighting, no text",
+  "parameters": {
+    "model": "Nano-Banana-pro",
+    "size": "1536x1024",
+    "prompt_language": "en"
+  },
+  "output": "outputs/observatory.png"
+}
